@@ -134,6 +134,11 @@ img.to_top {
 	width: 3rem;
 }
 
+img.group_photo {
+	width: calc(100vw - 2 * var(--margin-side));
+	hight: auto;
+}
+
 @media screen and (max-width:480px) {
 
 	:root {
