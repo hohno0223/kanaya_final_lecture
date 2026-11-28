@@ -136,7 +136,7 @@ img.to_top {
 
 img.group_photo {
 	width: calc(100vw - 2 * var(--margin-side));
-	hight: auto;
+	height: auto;
 }
 
 @media screen and (max-width:480px) {
